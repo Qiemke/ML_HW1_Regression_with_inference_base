@@ -11,7 +11,7 @@
 * `data.csv` — очищенный тренировочный датасет (для графиков EDA в приложении).
 * `requirements.txt` — зависимости для запуска приложения.
 
-🔗 **Ссылка на Streamlit Cloud:** *[]*
+🔗 **Ссылка на Streamlit Cloud:** *[https://qiemke-ml-hw1-regression-with-inference-base-app-rhjbhr.streamlit.app/]*
 
 ---
 
